@@ -1,0 +1,11 @@
+# Godot 4 cache and import data (regenerated automatically)
+GoDot/.godot/
+GoDot/android/
+*.tmp
+# Exported builds
+GoDot/build/
+GoDot/export/
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
