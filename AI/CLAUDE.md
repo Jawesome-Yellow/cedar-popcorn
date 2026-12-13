@@ -37,6 +37,8 @@ Read this file and GAME_BRIEF.md at the start of every session. GAME_BRIEF.md is
 - Git for version control.
 
 ## Git
+- GitHub (`Jawesome-Yellow/cedar-popcorn`, branch `main`) is the single source of truth. I edit docs from my PC and from claude.ai on my phone.
+- **Start of every session:** pull the latest from GitHub before changing anything. **After every change:** commit and push, so the other device sees it.
 - Set up git at the start if it isn't already, with a Godot-appropriate .gitignore.
 - Commit after every working step with a clear, plain-language message.
 - Before any risky change, make sure the current state is committed so we can roll back.
