@@ -36,9 +36,20 @@ Read this file and GAME_BRIEF.md at the start of every session. GAME_BRIEF.md is
 - Target: PC (Windows), keyboard + mouse and gamepad.
 - Git for version control.
 
+## Where Things Live
+- **Design docs: Google Drive is the master copy.** Folder "Cedar & Popcorn": https://drive.google.com/drive/folders/1Yy7Ul3LK4t1P3a024uMm74rFmUzd4oc8. I edit them from claude.ai on my phone as well as here.
+  | Google Doc | Mirror in repo | Doc ID |
+  |---|---|---|
+  | Game Brief | `AI/GAME_BRIEF.md` | 1gFcqr_iYZqbEIkaNmNnTpoiTDgmcPm2b1eTQD0Yy7kY |
+  | Decision Log | `AI/DECISION_LOG.md` | 1QXmPofUjBkbkPgo2TS-QXdh6UTeJ-T0vkcUXtE2W8Mc |
+  | Open Questions | `AI/OPEN_QUESTIONS.md` | 1m40q0Bo1oUvvG2XYojfg8wfB0Z6nmK8UPpmSwuYrcyk |
+- **Start of every PC session:** pull from GitHub, then read the Drive docs and refresh the repo mirrors if they changed (commit as "Sync design docs from Drive"). Never edit a mirror without making the same change in Drive first.
+- New design docs are created in Drive first, then added to this table and mirrored.
+- **This file (CLAUDE.md) stays master in the repo.** It's how we work, not design.
+- **Code and project files: GitHub** (`Jawesome-Yellow/cedar-popcorn`, branch `main`).
+
 ## Git
-- GitHub (`Jawesome-Yellow/cedar-popcorn`, branch `main`) is the single source of truth. I edit docs from my PC and from claude.ai on my phone.
-- **Start of every session:** pull the latest from GitHub before changing anything. **After every change:** commit and push, so the other device sees it.
+- **After every change:** commit and push.
 - Set up git at the start if it isn't already, with a Godot-appropriate .gitignore.
 - Commit after every working step with a clear, plain-language message.
 - Before any risky change, make sure the current state is committed so we can roll back.
