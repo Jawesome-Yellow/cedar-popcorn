@@ -1,106 +1,132 @@
 # Cedar & Popcorn — Game Brief
 
 ## Pitch
-One winter evening in an Appalachian holler. You head into the snowy woods behind the family cabin to find a Christmas tree and gather what you need to decorate it, then bring it all home and trim the tree by firelight.
+
+One winter afternoon in an Appalachian holler. This year, cutting the Christmas tree is your job. Head into the snowy woods, find the right tree and drag it home, then gather decorations from the forest before the reveal.
 
 ## The Feeling
-Cozy, with a little adventure and a lot of nostalgia. It should feel like a warm memory of Christmas from long ago: quiet, gentle, handmade.
+
+Cozy, with a little adventure and a lot of nostalgia. A small, simple game of exploring, choosing, and collecting that feels like a warm memory of Christmas from long ago.
 
 ## Pillars
-1. **Cozy first.** No fail states, no timers, no threat. The cold is atmosphere, not danger.
-2. **Gentle discovery.** The woods reward curiosity with small, beautiful moments.
-3. **Memory.** Each found item carries a short remembered line about old mountain Christmas traditions.
-4. **Presentation.** Lighting, camera, and sound do the emotional heavy lifting. The finale is the payoff.
+
+1. **Cozy first.** The top pillar, never traded away. No fail states, no timers, no deadlines, no threat. The cold is atmosphere, not danger.  
+2. **Simple and clear.** Two tasks: get the tree, gather the decorations. The player always knows what to do next.  
+3. **Gentle discovery.** The woods reward looking around.  
+4. **Presentation.** Lighting, camera, and sound carry the mood. The reveal is the payoff.
 
 ## Perspective & Story
-- **Player character:** intentionally ambiguous. No name, no defined face, so players can step into the memory as their own.
-- **The hidden story:** the game is a grandparent's childhood memory, and the player is living inside it. This is never stated outright.
-- **Memory lines** are written in the voice of an older person recalling that night from childhood. Read together, they quietly tell the story.
-- **No framing device for now.** A narrator-style framing (an unseen older voice at the opening and close) is a possible later addition; see Stretch Goals.
+
+* **Player character:** a child, about 9 years old. No name; a simple, generic face with little to no facial animation.  
+* **Memory frame:** the game is a grandparent's childhood memory. It is set up only by the opening text, "That was the year Daddy said the tree was my job." It is never stated outright, and there are no memory lines on pickups.  
+* **No narrator framing for now.** See Stretch Goals.
 
 ## Setting
-- A small, hand-built patch of Appalachian woods behind a log cabin, early 1900s feel.
-- Landmarks: the cabin, a creek with a footlog, an old split-rail fence line, a frozen pond, and a hilltop with a view of the holler.
-- Time: late afternoon into night. The light shifts from gold to blue dusk to night as the player progresses.
 
-## Core Loop
-1. **Explore** the woods freely. The space is small enough to learn by heart.
-2. **Find and gather** decorations. Each pickup has a small discovery moment (camera ease-in, sound, memory line).
-3. **Choose and cut the cedar.** Several candidate trees; the player picks one.
-4. **Drag the tree home** as dusk turns to night and the cabin windows glow.
-5. **Decorate** inside: string popcorn and cranberries, then place the gathered items on the tree.
-6. **Finale:** lights come on, the camera pulls back through the window into the falling snow. End.
+* A small, hand-built patch of Appalachian woods behind a log cabin, early 1900s feel.  
+* Landmarks: the cabin, a creek with a footlog, an old split-rail fence line, a frozen pond, a hilltop with a view of the holler, and the cedar stand, a fair walk from the cabin.  
+* Time: late afternoon toward sunset, driven by progress, not a clock. Each step (cutting the tree, each item found) lowers the sun, and the walk home is at dusk. Night falls during the fade to the reveal. No deadline; the player can never run out of light.
 
-## Gatherables (woods)
-| Item | Where | Memory line (draft) |
-|---|---|---|
-| Cedar tree | Hillside grove | "We never bought a tree. You went out and found the one that was waiting for you." |
-| Holly | Along the creek | "Mama said the berries were the brightest red God made all winter." |
-| Pinecones | Under the big pines | "We'd sit by the fire and count which ones had opened up." |
-| Mistletoe | High in an old oak | "It always grew just out of reach. Daddy had a long pole for it." |
-| Bittersweet vine | Fence line | "Orange as a coal. It lasted till spring if you left it be." |
-| Cardinal feather | Frozen pond | "Finding one felt like somebody'd left it there for you." |
+## Game Flow
 
-At home: popcorn and cranberries for stringing, plus a stocking with an orange and a peppermint stick revealed in the finale.
+1. **Opening:** the player starts outside the cabin. On-screen text: "That was the year Daddy said the tree was my job."  
+2. **Find the tree:** walk out to the cedar stand. Most trees won't work; interacting with one shows a short line saying why (see Tree Reactions).  
+3. **Choose and cut:** five trees work. Interacting with one of them cuts it.  
+4. **Drag it home:** dragging slows the player. The tree is left at the cabin.  
+5. **Gather decorations:** a checklist appears top-left. Find the items along the trail and in the forest; each one checks off when collected.  
+6. **Head home:** when the list is complete, text tells the player to head back and decorate.  
+7. **Reveal:** at the cabin, fade to black (night falls during the fade), then fade up inside the cabin: the player stands in front of the glowing decorated tree, and a window behind it shows a blue winter night with falling snow. No one else appears; the family is felt only through traces (the fire already lit, a coat on a hook, stockings hung). End screen: Play again?
+
+## Tree Reactions (draft)
+
+* Too big: "That's too big. I'd never get it home."  
+* Too small: "That's too small. It won't be big enough for all the presents and decorations."  
+* Squirrels: "We can't take that one. There's a family of squirrels living in it."  
+* Bird's nest: "There's a bird's nest in that one. We'll leave it be."
+
+## Decoration Checklist
+
+* 5 pinecones  
+* 1 piece of mistletoe (already fallen, on the ground at the foot of the oak; no tools)  
+* 3 sprigs of holly with 2 red berries  
+* 5 twigs (for one twig star on top of the tree)  
+* 3 fallen cedar boughs  
+* Bittersweet vine (along the fence line)
+
+The gathered items appear on the tree in the reveal.
 
 ## Player & Controls
-- Third-person, walking pace with an optional slightly faster stroll. No jumping needed.
-- PC: keyboard + mouse, and gamepad support.
-- Interact with one button. Carrying the tree slows the player and changes the camera.
+
+* Third-person, child-scale (about 9 years old), walking pace with an optional slightly faster stroll. No jumping needed.  
+* PC: keyboard \+ mouse, and gamepad support.  
+* Center-screen reticle. Whatever is under it gets a glowing outline; one button interacts (collect, check a tree, cut). Works the same on mouse and gamepad.  
+* Dragging the tree slows the player and changes the camera.
 
 ## Camera
-- Third-person follow camera with gentle positional lag and smooth collision pull-in.
-- Short authored camera moments for discoveries, the tree cut, arriving home, and the finale.
-- All camera values exposed for tuning.
+
+* Third-person follow camera, always behind the player during gameplay, with gentle positional lag and smooth collision pull-in.  
+* Short authored camera moments for the tree cut and arriving home stay behind the player. Only the reveal shot is free of this rule.  
+* All camera values exposed for tuning.
 
 ## Art Direction
-- Stylized, soft, painterly low-poly. Warm interiors versus cool blue exteriors.
-- Lighting and color grading carry the mood: golden hour → blue dusk → night with window glow and lantern light.
-- Falling snow, breath vapor, chimney smoke.
-- Assets: start from CC0 kits (Kenney, Quaternius, Poly Haven), kitbash in Blender, unify with materials, lighting, and post-processing.
+
+* Stylized, soft, painterly low-poly. Warm interiors versus cool blue exteriors.  
+* Lighting and color grading carry the mood: golden afternoon sinking toward sunset, with the cabin windows glowing. The reveal is warm tree glow inside against blue winter night in the window.  
+* Falling snow, breath vapor, chimney smoke.  
+* Animals in the rejected trees: squirrels and a bird's nest, simple and lightly animated at most.  
+* Assets: start from CC0 kits (Kenney, Quaternius, Poly Haven), kitbash in Blender, unify with materials, lighting, and post-processing.
 
 ## Audio
-- Wind, crunching snow footsteps, creek trickle, distant birds, crackling fire.
-- Simple acoustic music (fiddle, dulcimer, guitar feel), sparse in the woods, warmer at home.
-- Memory lines as on-screen text first; voice-over is a stretch goal.
+
+* Wind, crunching snow footsteps, creek trickle, distant birds, crackling fire.  
+* Simple acoustic music (fiddle, dulcimer, guitar feel), sparse in the woods, warmer at home.  
+* All lines are on-screen text; voice-over is a stretch goal.
 
 ## UX
-- Minimal HUD. No inventory screen; gathered items appear in a basket the player carries.
-- Subtle diegetic hints: a glint, a bird landing, a path in the snow.
-- Gentle onboarding through the space itself, not tutorials.
+
+* Checklist in the top-left: item names and counts, checked off as found. No other HUD.  
+* Center reticle with a glowing outline on interactable objects.  
+* Short on-screen text for the opening, tree reactions, and the head-home prompt.  
+* Gentle onboarding through the space and these lines, not tutorials.
 
 ## Scope
-- One map, one character, one evening. About 15–30 minutes of play.
-- **Not in scope:** combat, failure states, save system, dialogue trees, multiple levels, crafting menus.
+
+* One map, one character, one afternoon. About 15–30 minutes of play.  
+* **Not in scope:** combat, failure states, save system, dialogue trees, multiple levels, crafting menus, indoor decorating gameplay.
 
 ## Tech
-- Engine: Godot 4 (latest stable), GDScript.
-- Target: PC (Windows).
-- All gameplay, camera, and timing values live in tunable data (exported variables or resource files) and are adjustable without editing code.
-- An in-game debug panel for live tuning during development.
-- Git for version control from day one.
+
+* Engine: Godot 4.8, GDScript.  
+* Target: PC (Windows).  
+* All gameplay, camera, and timing values live in tunable data (exported variables or resource files) and are adjustable without editing code.  
+* An in-game debug panel for live tuning during development.  
+* Git for version control from day one.
 
 ## Milestones
-1. **Feel:** the player walks around a greybox woods with a camera that feels right.
-2. **Gather:** pick up items, see them in the basket, cut and drag the tree home.
-3. **Decorate:** indoor scene, popcorn stringing, placing items on the tree.
-4. **Atmosphere:** day-to-night lighting, snow, fog, sound.
-5. **Memory & finale:** memory lines and the closing camera shot.
+
+1. **Feel:** the player walks around a greybox woods with a camera that feels right.  
+2. **Tree:** the cedar stand, tree reactions, cutting, and dragging the tree home.  
+3. **Gather:** reticle and outline, checklist HUD, collecting every item.  
+4. **Atmosphere:** afternoon-to-sunset lighting, snow, fog, sound.  
+5. **Reveal:** opening text, head-home prompt, fade and reveal shot, play again.  
 6. **Polish:** art pass, audio pass, playtesting, bug fixes.
 
 Each milestone ends with something playable and tested before moving on.
 
 ## Cut List (if time runs short)
-- Popcorn stringing becomes a simple placement step.
-- Fewer gatherables (minimum: cedar, holly, pinecones).
-- Smaller map.
-- Memory lines stay text only.
+
+* Fewer checklist items.  
+* Rejected trees use text only, with no animal models.  
+* Smaller map.
 
 ## Decisions
-- **Title:** Cedar & Popcorn (final).
-- **Player character:** left ambiguous.
-- **Framing device:** none for the first version; memory lines carry the story.
+
+* **Title:** Cedar & Popcorn (final).  
+* **Structure:** tree first, then decorations from a checklist, then the reveal. No decorating gameplay.  
+* **Player character:** a child, about 9; no name; simple generic face, little to no facial animation. Camera stays behind the player for all gameplay.  
+* **Memory frame:** carried only by the opening line; no memory lines on pickups.
 
 ## Stretch Goals (after the core game is finished)
-- Framing device: an unseen older voice opening and closing the game, revealing it as a grandparent's memory.
-- Voice-over for the memory lines.
+
+* Framing device: an unseen older voice opening and closing the game, revealing it as a grandparent's memory.  
+* Voice-over for the on-screen lines.

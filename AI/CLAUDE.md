@@ -67,7 +67,7 @@ Read this file and GAME_BRIEF.md at the start of every session. GAME_BRIEF.md is
 res://
   scenes/        # .tscn scenes (world, player, cabin, ui)
   scripts/       # .gd scripts, organized to mirror scenes/
-  data/          # tunable resources (.tres), memory lines, item definitions
+  data/          # tunable resources (.tres), on-screen text lines, item definitions
   art/
     models/
     materials/
@@ -78,7 +78,7 @@ res://
     sfx/
   ui/
 ```
-- Keep content (memory lines, item names, item locations) in data files, not hardcoded in scripts, so I can edit text and tuning directly.
+- Keep content (on-screen lines, tree reactions, checklist items, item locations) in data files, not hardcoded in scripts, so I can edit text and tuning directly.
 
 ## Code Conventions
 - Typed GDScript, snake_case for variables and functions, PascalCase for classes and nodes.
@@ -92,7 +92,7 @@ res://
 - Mood comes from lighting, fog, color grading, and post-processing. Treat these as first-class features, all tunable.
 - Use placeholder greybox geometry until I approve the feel of a milestone. Don't spend time on art polish before then.
 - Assets come from CC0 kits (Kenney, Quaternius, Poly Haven) and my own Blender kitbashing. Keep a `CREDITS.md` listing every asset source and its license.
-- Authored camera moments (discoveries, tree cut, arriving home, finale) should be easy for me to adjust: positions, timing, easing, and FOV exposed.
+- Authored camera moments (tree cut, arriving home, the reveal) should be easy for me to adjust: positions, timing, easing, and FOV exposed.
 
 ## Scope Guardrails
 - Stay inside the scope in GAME_BRIEF.md. If I ask for something that grows scope, point it out and suggest whether it belongs in the current milestone, a later one, or Stretch Goals.
