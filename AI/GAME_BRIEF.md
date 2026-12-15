@@ -18,7 +18,7 @@ Cozy, with a little adventure and a lot of nostalgia. A small, simple game of ex
 ## Perspective & Story
 
 * **Player character:** a child, about 9 years old. No name; a simple, generic face with little to no facial animation.  
-* **Memory frame:** the game is a grandparent's childhood memory. It is set up only by the opening text, "That was the year Daddy said the tree was my job." It is never stated outright, and there are no memory lines on pickups.  
+* **Memory frame:** the game is a grandparent's childhood memory. It is set up only by the opening text, "That was the year Daddy said the tree was my job." It is never stated outright, and there are no memory lines on pickups. Two voices on purpose: the opening line is the grandparent looking back; everything after (tree reactions, the head-home prompt) is the child in the moment. Start with a memory, then be in it.  
 * **No narrator framing for now.** See Stretch Goals.
 
 ## Setting
@@ -35,7 +35,7 @@ Cozy, with a little adventure and a lot of nostalgia. A small, simple game of ex
 4. **Drag it home:** dragging slows the player. The tree is left at the cabin.  
 5. **Gather decorations:** a checklist appears top-left. Find the items along the trail and in the forest; each one checks off when collected.  
 6. **Head home:** when the list is complete, text tells the player to head back and decorate.  
-7. **Reveal:** at the cabin, fade to black (night falls during the fade), then fade up inside the cabin: the player stands in front of the glowing decorated tree, and a window behind it shows a blue winter night with falling snow. No one else appears; the family is felt only through traces (the fire already lit, a coat on a hook, stockings hung). End screen: Play again?
+7. **Reveal:** at the cabin, fade to black (night falls during the fade), then fade up inside the cabin: the player stands in front of the glowing decorated tree (the gathered items plus popcorn garland and dried orange slices), and a window behind it shows a blue winter night with falling snow. No one else appears; the family is felt only through traces (the fire already lit, a coat on a hook, stockings hung). End screen: Play again?
 
 ## Tree Reactions (draft)
 
@@ -53,7 +53,9 @@ Cozy, with a little adventure and a lot of nostalgia. A small, simple game of ex
 * 3 fallen cedar boughs  
 * Bittersweet vine (along the fence line)
 
-The gathered items appear on the tree in the reveal.
+The gathered items appear on the tree in the reveal, alongside family-made decorations the player didn't gather: popcorn garland, dried orange slices, and similar handmade things.
+
+Placement (PLACEHOLDER, to review in world design): cedar boughs at the cedar stand; holly along the creek near the footlog; pinecones under the pines ringing the frozen pond; mistletoe under a lone old oak on the hilltop; bittersweet on the fence line; twigs scattered along the trails between landmarks.
 
 ## Player & Controls
 

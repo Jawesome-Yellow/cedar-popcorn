@@ -43,6 +43,7 @@ Read this file and GAME_BRIEF.md at the start of every session. GAME_BRIEF.md is
   | Game Brief | `AI/GAME_BRIEF.md` | 1gFcqr_iYZqbEIkaNmNnTpoiTDgmcPm2b1eTQD0Yy7kY |
   | Decision Log | `AI/DECISION_LOG.md` | 1QXmPofUjBkbkPgo2TS-QXdh6UTeJ-T0vkcUXtE2W8Mc |
   | Open Questions | `AI/OPEN_QUESTIONS.md` | 1m40q0Bo1oUvvG2XYojfg8wfB0Z6nmK8UPpmSwuYrcyk |
+  | Decision Archive (history only, not current) | `AI/DECISION_ARCHIVE.md` | 1PYZ9RTE_6wnwT7mLuXOwqBHS21x7p7JIxcYQysc02U4 |
 - **Start of every PC session:** pull from GitHub, then read the Drive docs and refresh the repo mirrors if they changed (commit as "Sync design docs from Drive"). Never edit a mirror without making the same change in Drive first.
 - New design docs are created in Drive first, then added to this table and mirrored.
 - **This file (CLAUDE.md) stays master in the repo.** It's how we work, not design.
