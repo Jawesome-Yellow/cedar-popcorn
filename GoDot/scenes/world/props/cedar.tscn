@@ -1,0 +1,42 @@
+[gd_scene load_steps=6 format=3]
+
+[sub_resource type="StandardMaterial3D" id="mat_trunk"]
+albedo_color = Color(0.36, 0.3, 0.26, 1)
+roughness = 0.95
+
+
+[sub_resource type="CylinderMesh" id="mesh_trunk"]
+top_radius = 0.12
+bottom_radius = 0.15
+height = 0.8
+
+[sub_resource type="StandardMaterial3D" id="mat_crown"]
+albedo_color = Color(0.24, 0.4, 0.26, 1)
+roughness = 0.95
+
+
+[sub_resource type="CylinderMesh" id="mesh_crown"]
+top_radius = 0.0
+bottom_radius = 1.1
+height = 4.0
+radial_segments = 10
+
+[sub_resource type="CylinderShape3D" id="shape"]
+radius = 0.75
+height = 2.0
+
+[node name="Cedar" type="StaticBody3D"]
+
+[node name="Collision" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0, 0)
+shape = SubResource("shape")
+
+[node name="Trunk" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0)
+mesh = SubResource("mesh_trunk")
+surface_material_override/0 = SubResource("mat_trunk")
+
+[node name="Crown" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.6, 0)
+mesh = SubResource("mesh_crown")
+surface_material_override/0 = SubResource("mat_crown")

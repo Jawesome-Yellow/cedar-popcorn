@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="PlayerMovementSettings" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/player_movement_settings.gd" id="1_s"]
+
+[resource]
+script = ExtResource("1_s")
+walk_speed = 2.0
+stroll_speed = 3.0
+backward_multiplier = 0.6
+strafe_multiplier = 0.75
+acceleration = 8.0
+deceleration = 10.0
+max_slope_degrees = 40.0
+gravity_multiplier = 2.0

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ControlSettings" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/control_settings.gd" id="1_s"]
+
+[resource]
+script = ExtResource("1_s")
+mouse_sensitivity = 0.12
+stick_turn_speed = 140.0
+stick_pitch_speed = 90.0
+stick_curve = 1.8
+stick_deadzone = 0.15
+invert_y = false
+turn_smoothing = 0.04

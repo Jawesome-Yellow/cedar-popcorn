@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="CameraSettings" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/camera_settings.gd" id="1_s"]
+
+[resource]
+script = ExtResource("1_s")
+distance = 3.0
+pivot_height = 1.15
+shoulder_offset = 0.0
+fov = 65.0
+stroll_fov_boost = 2.0
+default_pitch = -10.0
+pitch_min = -50.0
+pitch_max = 25.0
+follow_speed = 10.0
+vertical_follow_speed = 6.0
+turn_follow_speed = 18.0
+collision_radius = 0.25
+pull_in_speed = 18.0
+push_out_speed = 3.0
+min_distance = 0.6

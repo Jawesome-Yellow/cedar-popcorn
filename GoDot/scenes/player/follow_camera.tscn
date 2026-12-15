@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/camera/follow_camera.gd" id="1_cam"]
+[ext_resource type="Resource" path="res://data/camera.tres" id="2_cam"]
+[ext_resource type="Resource" path="res://data/controls.tres" id="3_ctrl"]
+
+[node name="FollowCamera" type="Node3D" groups=["follow_camera"]]
+physics_interpolation_mode = 2
+script = ExtResource("1_cam")
+settings = ExtResource("2_cam")
+controls = ExtResource("3_ctrl")
+
+[node name="Camera3D" type="Camera3D" parent="."]
+current = true
+fov = 65.0
+far = 400.0
