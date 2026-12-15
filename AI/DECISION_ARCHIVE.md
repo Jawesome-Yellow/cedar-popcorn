@@ -4,6 +4,7 @@ Decisions that were replaced, kept for history only. **Nothing here is current.*
 
 | Archived | Old decision | Replaced by |
 | :---- | :---- | :---- |
+| 2026-12-15 | (2026-12-14, wording) "The memory frame is set only by the opening line." Also the brief's stretch goal: "an unseen older voice opening and closing the game." | 2026-12-15: closing line in the grandparent's voice. The frame is now the opening and closing lines, and the narrator stretch goal is now voicing those two lines. |
 | 2026-12-15 | (2026-12-14) Player carries an open basket while gathering. After the tree is cut, the basket rides on the tree for the trip home (Q2). Why: keeps the haul visible with no HUD, no new props, hands free to drag the tree. | 2026-12-14: Top-left checklist HUD; no basket. |
 | 2026-12-15 | (2026-12-13, wording) "Player is a child, about 9 years old. Still no name, no defined face." | 2026-12-14 clarification: simple, generic face with little to no facial animation. Log row now reads "No name." |
 | 2026-12-15 | (brief) Player character left ambiguous: no name, no defined face. Why: players step into the memory as their own. | 2026-12-13: child, about 9, no name. 2026-12-14: simple generic face. |

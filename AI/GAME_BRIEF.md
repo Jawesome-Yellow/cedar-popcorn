@@ -18,8 +18,8 @@ Cozy, with a little adventure and a lot of nostalgia. A small, simple game of ex
 ## Perspective & Story
 
 * **Player character:** a child, about 9 years old. No name; a simple, generic face with little to no facial animation.  
-* **Memory frame:** the game is a grandparent's childhood memory. It is set up only by the opening text, "That was the year Daddy said the tree was my job." It is never stated outright, and there are no memory lines on pickups. Two voices on purpose: the opening line is the grandparent looking back; everything after (tree reactions, the head-home prompt) is the child in the moment. Start with a memory, then be in it.  
-* **No narrator framing for now.** See Stretch Goals.
+* **Memory frame:** the game is a grandparent's childhood memory. It is bookended by two lines in the grandparent's voice. Opening text: "That was the year Daddy said the tree was my job." Closing text, after the reveal (draft): "It was truly a magical year, and a tradition and moment I still carry in my heart to this day." Until that closing line it is never stated outright, and there are no memory lines on pickups. Two voices on purpose: the opening and closing lines are the grandparent looking back; everything in between (tree reactions, the head-home prompt) is the child in the moment. Start with a memory, live it as the child, then close back in the memory.  
+* **No narrator voice for now; the frame is on-screen text. See Stretch Goals.**
 
 ## Setting
 
@@ -35,7 +35,7 @@ Cozy, with a little adventure and a lot of nostalgia. A small, simple game of ex
 4. **Drag it home:** dragging slows the player. The tree is left at the cabin.  
 5. **Gather decorations:** a checklist appears top-left. Find the items along the trail and in the forest; each one checks off when collected.  
 6. **Head home:** when the list is complete, text tells the player to head back and decorate.  
-7. **Reveal:** at the cabin, fade to black (night falls during the fade), then fade up inside the cabin: the player stands in front of the glowing decorated tree (the gathered items plus popcorn garland and dried orange slices), and a window behind it shows a blue winter night with falling snow. No one else appears; the family is felt only through traces (the fire already lit, a coat on a hook, stockings hung). End screen: Play again?
+7. **Reveal:** at the cabin, fade to black (night falls during the fade), then fade up inside the cabin: the player stands in front of the glowing decorated tree (the gathered items plus popcorn garland and dried orange slices), and a window behind it shows a blue winter night with falling snow. No one else appears; the family is felt only through traces (the fire already lit, a coat on a hook, stockings hung). Then the closing text in the grandparent's voice, then the end screen: Play again?
 
 ## Tree Reactions (draft)
 
@@ -88,7 +88,7 @@ Placement (PLACEHOLDER, to review in world design): cedar boughs at the cedar st
 
 * Checklist in the top-left: item names and counts, checked off as found. No other HUD.  
 * Center reticle with a glowing outline on interactable objects.  
-* Short on-screen text for the opening, tree reactions, and the head-home prompt.  
+* Short on-screen text for the opening, tree reactions, the head-home prompt, and the closing line.  
 * Gentle onboarding through the space and these lines, not tutorials.
 
 ## Scope
@@ -110,7 +110,7 @@ Placement (PLACEHOLDER, to review in world design): cedar boughs at the cedar st
 2. **Tree:** the cedar stand, tree reactions, cutting, and dragging the tree home.  
 3. **Gather:** reticle and outline, checklist HUD, collecting every item.  
 4. **Atmosphere:** afternoon-to-sunset lighting, snow, fog, sound.  
-5. **Reveal:** opening text, head-home prompt, fade and reveal shot, play again.  
+5. **Reveal:** opening text, head-home prompt, fade and reveal shot, closing text, play again.  
 6. **Polish:** art pass, audio pass, playtesting, bug fixes.
 
 Each milestone ends with something playable and tested before moving on.
@@ -126,9 +126,9 @@ Each milestone ends with something playable and tested before moving on.
 * **Title:** Cedar & Popcorn (final).  
 * **Structure:** tree first, then decorations from a checklist, then the reveal. No decorating gameplay.  
 * **Player character:** a child, about 9; no name; simple generic face, little to no facial animation. Camera stays behind the player for all gameplay.  
-* **Memory frame:** carried only by the opening line; no memory lines on pickups.
+* **Memory frame:** carried by the opening and closing lines in the grandparent's voice; no memory lines on pickups.
 
 ## Stretch Goals (after the core game is finished)
 
-* Framing device: an unseen older voice opening and closing the game, revealing it as a grandparent's memory.  
+* Voice the opening and closing lines with an older narrator's voice (they already exist as on-screen text).  
 * Voice-over for the on-screen lines.
